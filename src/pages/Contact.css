@@ -1,0 +1,56 @@
+.contact-page {
+  padding: 3rem 2rem;
+  text-align: center;
+  background: #f9f9f9;
+}
+
+.contact-page h2 {
+  color: #0e3a5d;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.contact-details {
+  flex: 1;
+  min-width: 280px;
+  text-align: left;
+}
+
+.contact-details h3 {
+  color: #0e3a5d;
+  margin-bottom: 0.5rem;
+}
+
+.contact-details p {
+  margin: 0.3rem 0;
+  line-height: 1.6;
+}
+
+.map-container {
+  flex: 1;
+  min-width: 320px;
+}
+
+.social-icons {
+  margin-top: 1rem;
+}
+
+.social-icons a {
+  color: #0e3a5d;
+  font-size: 1.5rem;
+  margin-right: 15px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #007bff;
+}
